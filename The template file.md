@@ -4,11 +4,11 @@ The template file is an excel file which contains the mapping information to cor
 
 The file has many pages; however, only the Data Entry page should be edited. The other pages contain internal information for Bulk Load.
 
-![The%20template%20file/Untitled.png](The%20template%20file/Untitled.png)
+![thetemplatefile/Untitled.png](thetemplatefile/Untitled.png)
 
 The "Data Entry" page contains columns that don't depend on the data model or the columns representing the data model.
 
-![The%20template%20file/Untitled%201.png](The%20template%20file/Untitled%201.png)
+![thetemplatefile/Untitled%201.png](thetemplatefile/Untitled%201.png)
 
 ## Common columns for events
 
@@ -24,7 +24,7 @@ The "Data Entry" page contains columns that don't depend on the data model or th
 - **Period**
 - **CO_RA_Data_Sources**
 
-![The%20template%20file/Untitled%202.png](The%20template%20file/Untitled%202.png)
+![thetemplatefile/Untitled%202.png](thetemplatefile/Untitled%202.png)
 
 ## Data model columns
 
@@ -32,4 +32,4 @@ The rest of the columns are particular to each data model, and the fields repres
 
 Validation for a *dropdown* in Excel is not mandatory. That is, you can still type an option not available in the dropdown list. The cell will display an error, and you can still save the file; however, it will produce an error when importing the data into DHIS2.
 
-![The%20template%20file/Untitled%203.png](The%20template%20file/Untitled%203.png)
+![thetemplatefile/Untitled%203.png](thetemplatefile/Untitled%203.png)

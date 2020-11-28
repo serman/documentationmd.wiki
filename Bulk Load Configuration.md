@@ -4,7 +4,7 @@ This is the Bulk Load configuration page.
 
 The users with access to the administrator settings panel can configure what it is available when creating a template.
 
-![Bulk%20Load%20Configuration/Untitled.png](Bulk%20Load%20Configuration/Untitled.png)
+![bulkloadconfiguration/Untitled.png](bulkloadconfiguration/Untitled.png)
 
 # Data model
 
@@ -12,13 +12,13 @@ The Bulk Load Admin can select between allowing users to explore multiple models
 
 If more than one model is available users can filter in the "download template" tab:
 
-![Bulk%20Load%20Configuration/Untitled%201.png](Bulk%20Load%20Configuration/Untitled%201.png)
+![bulkloadconfiguration/Untitled%201.png](bulkloadconfiguration/Untitled%201.png)
 
 If only one model is avialble this selection box dissapears.
 
 # Organisation Unit Visibility
 
-![Bulk%20Load%20Configuration/Untitled%202.png](Bulk%20Load%20Configuration/Untitled%202.png)
+![bulkloadconfiguration/Untitled%202.png](bulkloadconfiguration/Untitled%202.png)
 
 When creating a template, the admin can define three different ways to associate the data in the excel file to individual Organisation Units.
 
@@ -28,11 +28,11 @@ The ideal option, if the Organisation Units for the data collection are known wh
 
 If this option is selected, users can select Organisation Units on template generation.
 
-![Bulk%20Load%20Configuration/Untitled%203.png](Bulk%20Load%20Configuration/Untitled%203.png)
+![bulkloadconfiguration/Untitled%203.png](bulkloadconfiguration/Untitled%203.png)
 
 In the excel file the OU appears in a select box.
 
-![Bulk%20Load%20Configuration/Untitled%204.png](Bulk%20Load%20Configuration/Untitled%204.png)
+![bulkloadconfiguration/Untitled%204.png](bulkloadconfiguration/Untitled%204.png)
 
 In this case, for each row, you select the Organisation Unit among the options in the select box.
 
@@ -44,7 +44,7 @@ In this case, you postpone the decision until the template is imported with the 
 
 When this option is selected, a checkbox appears in the import window and the user importing the data can choose the * Organisation Unit*, with a maximum of one per file.
 
-![Bulk%20Load%20Configuration/Untitled%205.png](Bulk%20Load%20Configuration/Untitled%205.png)
+![bulkloadconfiguration/Untitled%205.png](bulkloadconfiguration/Untitled%205.png)
 
 **Remember when selecting OU on template import all data in the template file will be imported into a single OU.** 
 
@@ -65,11 +65,11 @@ If the event in the system and the importing event share the same ID, the event 
 
 1. **Time difference**
 
-![Bulk%20Load%20Configuration/Untitled%206.png](Bulk%20Load%20Configuration/Untitled%206.png)
+![bulkloadconfiguration/Untitled%206.png](bulkloadconfiguration/Untitled%206.png)
 
 2. **Certain data elements for the program**
 
-![Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%207.png](Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%207.png)
+![bulkloadconfiguration/Untitled%207.png](bulkloadconfiguration/Untitled%207.png)
 
 By clicking on *"Data elements filter"* this window appears. For each program, you can select which data elements are taken into consideration when comparing two events. By default, all elements are compared.
 
@@ -77,7 +77,7 @@ Move elements to the left side to exclude them from the comparison.
 
 # Permissions
 
-![Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%208.png](Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%208.png)
+![bulkloadconfiguration/Untitled%208.png](bulkloadconfiguration/Untitled%208.png)
 
 A DHIS2 user with access to Bulk Load will always have access to the "import data" section. Beyond that minimum access, there are two additional roles:
 
@@ -86,6 +86,6 @@ A DHIS2 user with access to Bulk Load will always have access to the "import dat
 
 By clicking on each level, you can add or remove the users and groups you need
 
-![Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%209.png](Bulk%20Load%20Configuration%2071716291ff8c473b8c7809af6cf0b282/Untitled%209.png)
+![bulkloadconfiguration/Untitled%209.png](bulkloadconfiguration/Untitled%209.png)
 
 These permissions are only relative to the sections defined within the Bulk Load App. Beyond having access to the bulk load import or template generation, users must have the right permissions to access or edit a program or dataset.

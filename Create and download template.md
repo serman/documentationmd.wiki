@@ -12,11 +12,11 @@ These three simple steps generate an excel file which can then be reimported ful
 
 The template list displays the programs or datasets that **you have access to**. 
 
-![Create%20and%20download%20template/Untitled.png](Create%20and%20download%20template/Untitled.png)
+![createdownloadtemplate/Untitled.png](createdownloadtemplate/Untitled.png)
 
 For datasets, you must also select the time period into which you will allow the template to insert data.
 
-![Create%20and%20download%20template/Untitled%201.png](Create%20and%20download%20template/Untitled%201.png)
+![createdownloadtemplate/Untitled%201.png](createdownloadtemplate/Untitled%201.png)
 
 ## 2. Select Organisation units
 
@@ -24,7 +24,7 @@ This option is only available if  "Select organisation Units on template generat
 
 You can select as many OU as required and they will be available for selection in the excel file.
 
-![Create%20and%20download%20template/ou_in_bulkload_and_excel.png](Create%20and%20download%20template/ou_in_bulkload_and_excel.png)
+![createdownloadtemplate/ou_in_bulkload_and_excel.png](createdownloadtemplate/ou_in_bulkload_and_excel.png)
 
 ## 3. Language
 
@@ -36,7 +36,7 @@ In this section you can choose one of the available themes for your system. A th
 
 ## 5. Populate the template with data
 
-![Create%20and%20download%20template/Untitled%202.png](Create%20and%20download%20template/Untitled%202.png)
+![createdownloadtemplate/Untitled%202.png](createdownloadtemplate/Untitled%202.png)
 
 By default templates contain no data, only row headers. By enabling this option, the template comes pre-populated with instance data for the selected time period. There are a few contexts where populating with data can be useful:
 

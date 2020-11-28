@@ -23,7 +23,7 @@ The bulk load interface offers four main sections:
 - **Themes** design a custom visual appearance for the excel file
 - **Settings** configure and define the available Bulk Load template options.
 
-![Intro/Untitled.png](Intro/Untitled.png)
+!iIntro/Untitled.png](intro/Untitled.png)
 
 # Use cases
 

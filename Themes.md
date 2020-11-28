@@ -4,7 +4,7 @@ Users granted permission to configure Bulk Load can create new themes. A theme d
 
 This feature is useful to create an Excel file with some corporate brand identity.
 
-![Themes/Untitled.png](Themes/Untitled.png)
+![Themes/Untitled.png](themes/Untitled.png)
 
 The colour pattern behaves differently for programs and datasets. 
 
