@@ -1,3 +1,12 @@
+- [Bulk Load Configuration](#bulk-load-configuration)
+- [Data model](#data-model)
+- [Organisation Unit Visibility](#organisation-unit-visibility)
+  * [Select Organisation Units on template generation](#select-organisation-units-on-template-generation)
+  * [Select Organisation Units on template import](#select-organisation-units-on-template-import)
+  * [Select Organisation Units on template generation and import](#select-organisation-units-on-template-generation-and-import)
+- [Duplicate detection for events (programs)](#duplicate-detection-for-events--programs-)
+- [Permissions](#permissions)
+
 # Bulk Load Configuration
 
 This is the Bulk Load configuration page.
@@ -38,7 +47,7 @@ In this case, for each row, you select the Organisation Unit among the options i
 
 ## Select Organisation Units on template import
 
-It might happen that you don't know the *Organisation Unit* when generating the template or the OU is not in the system yet. 
+It might happen that you don't know the _Organisation Unit_ when generating the template or the OU is not in the system yet. 
 
 In this case, you postpone the decision until the template is imported with the data.
 
