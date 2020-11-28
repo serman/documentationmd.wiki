@@ -1,3 +1,7 @@
+- [Common columns for events](#common-columns-for-events)
+- [Common columns for datasets](#common-columns-for-datasets)
+- [Data model columns](#data-model-columns)
+
 # The template file
 
 The template file is an excel file which contains the mapping information to correlate the columns in the spreadsheet with the metadata in the DHIS2 system.
@@ -29,7 +33,12 @@ The "Data Entry" page contains columns that don't depend on the data model or th
 ## Data model columns
 
 The rest of the columns are particular to each data model, and the fields representing option sets contain dropdowns to select elements.
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
 
-Validation for a *dropdown* in Excel is not mandatory. That is, you can still type an option not available in the dropdown list. The cell will display an error, and you can still save the file; however, it will produce an error when importing the data into DHIS2.
+*Validation for a *dropdown* in Excel is not mandatory. That is, you can still type an option not available in the dropdown list. The cell will display an error, and you can still save the file; however, it will produce an error when importing the data into DHIS2.*
+
+***
+
 
 ![thetemplatefile/Untitled%203.png](thetemplatefile/Untitled%203.png)
