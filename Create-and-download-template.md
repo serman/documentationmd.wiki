@@ -1,3 +1,9 @@
+  * [1. Select template](#1-select-template)
+  * [2. Select Organisation units](#2-select-organisation-units)
+  * [3. Language](#3-language)
+  * [4. Theme](#4-theme)
+  * [5. Populate the template with data](#5-populate-the-template-with-data)
+
 # Create and download template
 
 Creating an excel template is a straightforward process. No mapping is required.
