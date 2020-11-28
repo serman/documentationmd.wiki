@@ -1,3 +1,7 @@
+- [Import data](#import-data)
+  * [Duplicates and updates](#duplicates-and-updates)
+    + [Duplicate detection example (for events)](#duplicate-detection-example--for-events-)
+
 # Import data
 
 Import data reads the template Excel file filled with data and inserts the data into the corresponding data model in the instance.
