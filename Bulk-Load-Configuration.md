@@ -96,5 +96,9 @@ A DHIS2 user with access to Bulk Load will always have access to the "import dat
 By clicking on each level, you can add or remove the users and groups you need
 
 ![bulkloadconfiguration/Untitled%209.png](bulkloadconfiguration/Untitled%209.png)
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
 
-These permissions are only relative to the sections defined within the Bulk Load App. Beyond having access to the bulk load import or template generation, users must have the right permissions to access or edit a program or dataset.
+*These permissions are only relative to the sections defined within the Bulk Load App. Beyond having access to the bulk load import or template generation, users must have the right permissions to access or edit a program or dataset.*
+
+***
