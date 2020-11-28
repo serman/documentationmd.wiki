@@ -68,7 +68,7 @@ This option lets users decide when creating templates or importing data.
 
 Duplicate events are a relatively common problem. Sometimes the same data is loaded several times using different methods. Bulk Load runs an algorithm for each event to detect whether the event may already be in the system. Then we ask the user what to do with the suspect event.
 
-- [ ]  Captura de la pantalla preguntando si se quiere importar
+![bulkloadconfiguration/duplicados.png](bulkloadconfiguration/duplicados.png)
 
 If the event in the system and the importing event share the same ID, the event is assumed to be the same, and it will attempt to update it. But in other cases, the algorithm compares time difference and data elements to find duplicate events:
 
