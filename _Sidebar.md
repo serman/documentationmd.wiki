@@ -1,4 +1,4 @@
-[English](home-es-ES) | [Spanish](home)
+[English](home) | [Spanish](home-es-ES)
 
 * [Intro](home)
 * [Installation](Installation)
