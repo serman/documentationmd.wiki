@@ -1,5 +1,4 @@
-Change language
-
+Choose language:
 [English](home) | [Spanish](home-es-ES)
 
 ***
