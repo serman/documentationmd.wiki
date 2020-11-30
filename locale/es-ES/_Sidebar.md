@@ -1,4 +1,8 @@
-[English](home-es-ES) | [Spanish](home)
+Cambiar idioma:
+
+[English](home) | [Spanish](home-es-ES)
+
+***
 
 * [Intro](home-es-es)
 * [Instalación](Installation-es-es)
