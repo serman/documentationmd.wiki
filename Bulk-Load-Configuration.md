@@ -17,13 +17,13 @@ The users with access to the administrator settings panel can configure what it 
 
 # Data model
 
-The Bulk Load Admin can select between allowing users to explore multiple models or just one. Your organisation might decide that excel files are only a valid method to gather aggregated data but events because, for example, there is an android app or another interface available. In this case, the Bulk Load Admin would disable "Program".
+The Bulk Load Admin can select between allowing users to explore multiple models or just one. Your organisation might decide that excel files are only a valid method to gather aggregated data but not events because, for example, there is an android app or another interface available. In this case, the Bulk Load Admin would disable "Program".
 
 If more than one model is available users can filter in the "download template" tab:
 
 ![bulkloadconfiguration/Untitled%201.png](bulkloadconfiguration/Untitled%201.png)
 
-If only one model is avialble this selection box dissapears.
+If only one model is available this selection box disapears.
 
 # Organisation Unit Visibility
 

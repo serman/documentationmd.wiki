@@ -1,3 +1,5 @@
+[English](home-es-ES) | [Spanish](home)
+
 * [Intro](home)
 * [Installation](Installation)
 * [Bulk Load Configuration](Bulk-Load-Configuration)
