@@ -1,6 +1,6 @@
 Cambiar idioma:
 
-[English](home) | [Spanish](home-es-ES)
+[English](home) | [Spanish](home-es-ES) | [French](home-fr-FR)
 
 ***
 
