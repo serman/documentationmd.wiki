@@ -48,5 +48,5 @@ Dans cette section, vous pouvez choisir l’un des thèmes disponibles pour votr
 
 Par défaut, les modèles ne contiennent pas de données, mais seulement des en-têtes de ligne. En activant cette option, le modèle est prérempli de données d’instance pour la période sélectionnée. Il y a quelques contextes où le remplissage de données peut être utile :
 
-— Vous avez besoin de données antérieures comme référence.
-— Vous souhaitez vous assurer qu’il n’y a pas de données existantes.
+- Vous avez besoin de données antérieures comme référence.
+- Vous souhaitez vous assurer qu’il n’y a pas de données existantes.
