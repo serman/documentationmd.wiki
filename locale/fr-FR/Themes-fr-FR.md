@@ -8,8 +8,8 @@ Cette fonction est utile pour créer un fichier Excel avec une certaine identit�
 
 Le modèle de couleur se comporte différemment selon les programmes et les ensembles de données. 
 
-— Programme : Une couleur différente est attribuée à chaque section
-— Ensembles de données : Une couleur différente est attribuée à chaque élément de données.
+- Programme : Une couleur différente est attribuée à chaque section
+- Ensembles de données : Une couleur différente est attribuée à chaque élément de données.
 
 Une fois qu’un nom est attribué au thème, il sera disponible pour tous les utilisateurs de Bulk Load lors du téléchargement d’un nouveau modèle.
 
