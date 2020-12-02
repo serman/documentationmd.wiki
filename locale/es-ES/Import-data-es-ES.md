@@ -8,7 +8,7 @@ En la sección de “Importar datos” es donde se lee el archivo de plantilla d
 
 ![import/Untitled.png](import/Untitled.png)
 
-Bulk Load estar [configurado para permitirle seleccionar la unidad organizativa al importar] (Bulk%20Load%20Configuration.md). En este caso, aparece el menú de selección de Unidad Organizativa y le permite elegir una única unidad organizativa a la que se asignarán todos los datos.
+Bulk Load de estar [configurado para permitirle seleccionar la unidad organizativa al importar](Bulk-Load-Configuration-es-es). En este caso, aparece el menú de selección de Unidad Organizativa y le permite elegir una única unidad organizativa a la que se asignarán todos los datos.
 
 ![import/Untitled%201.png](import/Untitled%201.png)
 
