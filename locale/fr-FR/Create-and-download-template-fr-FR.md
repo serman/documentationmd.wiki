@@ -32,7 +32,7 @@ Cette option n’est disponible que si l’option « Sélectionner les unités
 
 Vous pouvez sélectionner autant de OU (unité d’organisation) que vous le souhaitez et ils seront disponibles pour la sélection dans le fichier Excel.
 
-![createdownloadtemplate/ou_in_bulkload_and_Excel.png](createdownloadtemplate/ou_in_bulkload_and_Excel.png)
+![createdownloadtemplate/ou_in_bulkload_and_excel.png](createdownloadtemplate/ou_in_bulkload_and_excel.png)
 
 ## 3. Langue
 
