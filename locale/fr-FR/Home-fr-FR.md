@@ -14,10 +14,10 @@ Bulk Load est une application DHIS2 pour l’interconnexion des fichiers DHIS2 e
 
 Plusieurs innovations font de Bulk Load une solution intéressante :
 
-— Excel généré automatiquement : Il n’est pas nécessaire d’effectuer un mapping manuel entre les données DHIS et les colonnes du fichier Excel.
-— **Validation** : Les cellules du fichier Excel résultant incluent une validation en fonction du type de données : nombres, jeux d’options, chaînes de caractères, dates, etc.
-— Thèmes : Vous pouvez personnaliser la couleur et l’apparence d'Excel résultant, y compris un en-tête personnalisé.
-— **Avancé** : Si vous avez besoin de modèles personnalisés, vous pouvez les construire en déployant un effort minimal pour le développement.
+- Excel généré automatiquement : Il n’est pas nécessaire d’effectuer un mapping manuel entre les données DHIS et les colonnes du fichier Excel.
+- **Validation** : Les cellules du fichier Excel résultant incluent une validation en fonction du type de données : nombres, jeux d’options, chaînes de caractères, dates, etc.
+- Thèmes : Vous pouvez personnaliser la couleur et l’apparence d'Excel résultant, y compris un en-tête personnalisé.
+- **Avancé** : Si vous avez besoin de modèles personnalisés, vous pouvez les construire en déployant un effort minimal pour le développement.
 
 # Interface
 
